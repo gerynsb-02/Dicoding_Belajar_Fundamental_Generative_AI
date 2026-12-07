@@ -1,0 +1,8 @@
+Sertifikat/
+venv/
+.venv/
+__pycache__/
+.env
+.env.local
+*.key
+*.pem
